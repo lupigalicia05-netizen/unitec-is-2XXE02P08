@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lib2XXE02P06/Lib2XXE02P06.csproj" />
+  </Folder>
+  <Project Path="test/Lib2XXE02P06.IntegrationTest/Lib2XXE02P06.IntegrationTest.csproj" />
+</Solution>
